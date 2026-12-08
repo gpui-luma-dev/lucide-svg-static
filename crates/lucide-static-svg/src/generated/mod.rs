@@ -1,4 +1,4 @@
-//! Generated Lucide catalog. Source version: 1.88.0
+//! Generated Lucide catalog. Source version: 1.89.0
 
 pub mod icons;
 pub mod paths;
